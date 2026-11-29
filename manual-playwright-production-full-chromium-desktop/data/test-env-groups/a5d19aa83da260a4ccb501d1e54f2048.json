@@ -1,1 +1,1 @@
-{"id":"a5d19aa83da260a4ccb501d1e54f2048","fullName":"storefront/inquiry/partner-inquiry.spec.ts:44:3","name":"MS-INQ-007 기업 견적: a malformed email is refused and the phone boxes keep only digits","status":"passed","testResultsByEnv":{"default":"3926ece604bb11636d277a247c8189f9"}}
+{"id":"a5d19aa83da260a4ccb501d1e54f2048","fullName":"storefront/inquiry/partner-inquiry.spec.ts:44:3","name":"MS-INQ-007 기업 견적: a malformed email is refused and the phone boxes keep only digits","status":"passed","testResultsByEnv":{"default":"fb500fb6891a9bcf82cc5aa3864f79b4"}}

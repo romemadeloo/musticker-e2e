@@ -1,1 +1,1 @@
-{"id":"79a9e99201ab440661115188c180e593","fullName":"admin/panel/admin-auth-guard.spec.ts:18:5","name":"MS-ADM-002 an anonymous visitor to /settings is sent to sign in and back","status":"passed","testResultsByEnv":{"default":"0164f0834d2fd0c146d292f06201e8f4"}}
+{"id":"79a9e99201ab440661115188c180e593","fullName":"admin/panel/admin-auth-guard.spec.ts:18:5","name":"MS-ADM-002 an anonymous visitor to /settings is sent to sign in and back","status":"passed","testResultsByEnv":{"default":"f2fd6a82ec5500337dc738fd8a4d2bed"}}

@@ -1,1 +1,1 @@
-{"id":"5f88dfd7f61ec9fc19f4466b1fa5b494","fullName":"admin/marketing/holidays.spec.ts:83:3","name":"MS-ADM-011 saving a blank holiday says which fields are missing","status":"skipped","testResultsByEnv":{"default":"fa989340875f21c4ee93a2f623fb3dc5"}}
+{"id":"5f88dfd7f61ec9fc19f4466b1fa5b494","fullName":"admin/marketing/holidays.spec.ts:83:3","name":"MS-ADM-011 saving a blank holiday says which fields are missing","status":"skipped","testResultsByEnv":{"default":"9e8753e786d457d00eba37e4f6b0113d"}}
