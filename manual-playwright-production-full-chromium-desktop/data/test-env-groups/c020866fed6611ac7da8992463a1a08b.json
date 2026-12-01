@@ -1,1 +1,1 @@
-{"id":"c020866fed6611ac7da8992463a1a08b","fullName":"storefront/discovery/catalog-crawl.spec.ts:13:5","name":"MS-DSC-007 catalog page renders without error: ./sheet-stickers/square-sheet","status":"passed","testResultsByEnv":{"default":"f30deca3e06bf77c825a8e5d401a47e2"}}
+{"id":"c020866fed6611ac7da8992463a1a08b","fullName":"storefront/discovery/catalog-crawl.spec.ts:13:5","name":"MS-DSC-007 catalog page renders without error: ./sheet-stickers/square-sheet","status":"passed","testResultsByEnv":{"default":"79fde2f1ad7230ff0048a1960201daa6"}}
