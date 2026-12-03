@@ -1,1 +1,1 @@
-{"id":"e9476ba8e48b79f1ae46450cc925a88d","fullName":"storefront/configuration/sticker-catalog-configurator.spec.ts:24:5","name":"MS-CFG-017 도무송 스티커 supports size and quantity selection through to cart","status":"passed","testResultsByEnv":{"default":"82503cfed1be507a4c75806f63879165"}}
+{"id":"e9476ba8e48b79f1ae46450cc925a88d","fullName":"storefront/configuration/sticker-catalog-configurator.spec.ts:24:5","name":"MS-CFG-017 도무송 스티커 supports size and quantity selection through to cart","status":"passed","testResultsByEnv":{"default":"8bd1985b65afd55588e73d73d69a3d9f"}}

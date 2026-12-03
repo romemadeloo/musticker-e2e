@@ -1,1 +1,1 @@
-{"id":"52113f860f178ec877f672f4a33ac2e6","fullName":"storefront/discovery/public-content.spec.ts:17:5","name":"MS-DSC-013 footer privacy link renders its public content","status":"failed","testResultsByEnv":{"default":"59e63d37742a144ad0fcda7a8e6d5997"}}
+{"id":"52113f860f178ec877f672f4a33ac2e6","fullName":"storefront/discovery/public-content.spec.ts:17:5","name":"MS-DSC-013 footer privacy link renders its public content","status":"passed","testResultsByEnv":{"default":"41d1c5959b91997ef64393fecc12efd8"}}
