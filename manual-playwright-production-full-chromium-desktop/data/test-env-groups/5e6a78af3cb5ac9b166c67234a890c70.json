@@ -1,1 +1,1 @@
-{"id":"5e6a78af3cb5ac9b166c67234a890c70","fullName":"admin/panel/admin-auth-guard.spec.ts:18:5","name":"MS-ADM-002 an anonymous visitor to /static-reviews is sent to sign in and back","status":"passed","testResultsByEnv":{"default":"070c057d41f2e2e6eb115220218dc9ba"}}
+{"id":"5e6a78af3cb5ac9b166c67234a890c70","fullName":"admin/panel/admin-auth-guard.spec.ts:18:5","name":"MS-ADM-002 an anonymous visitor to /static-reviews is sent to sign in and back","status":"passed","testResultsByEnv":{"default":"7bdef8f304a25fb8483bdfc36eecbb0a"}}
