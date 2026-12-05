@@ -1,1 +1,1 @@
-{"id":"cf9ffe75ee01ed5e609af7e7c4278cde","fullName":"storefront/discovery/public-content.spec.ts:9:5","name":"MS-DSC-011 footer refund link selects its FAQ topic and survives reload","status":"passed","testResultsByEnv":{"default":"bbe467e1cd01b44267369cdb8cdb7c89"}}
+{"id":"cf9ffe75ee01ed5e609af7e7c4278cde","fullName":"storefront/discovery/public-content.spec.ts:9:5","name":"MS-DSC-011 footer refund link selects its FAQ topic and survives reload","status":"passed","testResultsByEnv":{"default":"f876574faf4a33f63e9cfe7c4841e2f6"}}

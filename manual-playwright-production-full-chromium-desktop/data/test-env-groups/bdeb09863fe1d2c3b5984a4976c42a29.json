@@ -1,1 +1,1 @@
-{"id":"bdeb09863fe1d2c3b5984a4976c42a29","fullName":"admin/panel/admin-auth-guard.spec.ts:18:5","name":"MS-ADM-002 an anonymous visitor to /manage-shipping is sent to sign in and back","status":"passed","testResultsByEnv":{"default":"fd76fc8f9ccd7f8dbe9fa5e4d119fb9d"}}
+{"id":"bdeb09863fe1d2c3b5984a4976c42a29","fullName":"admin/panel/admin-auth-guard.spec.ts:18:5","name":"MS-ADM-002 an anonymous visitor to /manage-shipping is sent to sign in and back","status":"passed","testResultsByEnv":{"default":"bc3f982504e0d296f0489c152e0f6388"}}
