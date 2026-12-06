@@ -1,1 +1,1 @@
-{"id":"c944b88e8d3d35f2325ee26e883a4bd4","fullName":"storefront/security/throttle-detection.spec.ts:25:3","name":"MS-WAF-001 a subresource 403 storm is reported as throttling, not as missing content","status":"passed","testResultsByEnv":{"default":"c276565e416b1ef012de8efbdf8fc244"}}
+{"id":"c944b88e8d3d35f2325ee26e883a4bd4","fullName":"storefront/security/throttle-detection.spec.ts:25:3","name":"MS-WAF-001 a subresource 403 storm is reported as throttling, not as missing content","status":"passed","testResultsByEnv":{"default":"527b0b408fcea92ab6d0253401f02e35"}}

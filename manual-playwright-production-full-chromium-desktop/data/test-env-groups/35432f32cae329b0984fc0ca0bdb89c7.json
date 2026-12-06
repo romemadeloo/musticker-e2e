@@ -1,1 +1,1 @@
-{"id":"35432f32cae329b0984fc0ca0bdb89c7","fullName":"storefront/auth/login.spec.ts:94:3","name":"MS-AUTH-008 register entry is reachable from login","status":"passed","testResultsByEnv":{"default":"dbfe1a9b194a6a87b5978b99dc47395c"}}
+{"id":"35432f32cae329b0984fc0ca0bdb89c7","fullName":"storefront/auth/login.spec.ts:94:3","name":"MS-AUTH-008 register entry is reachable from login","status":"passed","testResultsByEnv":{"default":"68495b97e1680e955677c1d1e0265c99"}}

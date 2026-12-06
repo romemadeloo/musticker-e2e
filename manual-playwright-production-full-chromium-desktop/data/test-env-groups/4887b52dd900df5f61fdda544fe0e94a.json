@@ -1,1 +1,1 @@
-{"id":"4887b52dd900df5f61fdda544fe0e94a","fullName":"storefront/configuration/sticker-catalog-configurator.spec.ts:24:5","name":"MS-CFG-017 타원형 스티커 supports size and quantity selection through to cart","status":"passed","testResultsByEnv":{"default":"bd27e756fe0a03b7607e706878243a94"}}
+{"id":"4887b52dd900df5f61fdda544fe0e94a","fullName":"storefront/configuration/sticker-catalog-configurator.spec.ts:24:5","name":"MS-CFG-017 타원형 스티커 supports size and quantity selection through to cart","status":"passed","testResultsByEnv":{"default":"3cca8df8d3c76ca094b57517fc2ec603"}}

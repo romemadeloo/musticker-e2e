@@ -1,1 +1,1 @@
-{"id":"cf5edc186ced06cae7621a853ba8f84c","fullName":"storefront/account/profile.spec.ts:38:3","name":"MS-ACC-009 변경사항 저장 turns on only once the name has been edited","status":"passed","testResultsByEnv":{"default":"00fb3c21aa9a9c8e6e70de8ac7c743ab"}}
+{"id":"cf5edc186ced06cae7621a853ba8f84c","fullName":"storefront/account/profile.spec.ts:38:3","name":"MS-ACC-009 변경사항 저장 turns on only once the name has been edited","status":"passed","testResultsByEnv":{"default":"fe72ac1c0ac90929f2059014366bb5a4"}}
