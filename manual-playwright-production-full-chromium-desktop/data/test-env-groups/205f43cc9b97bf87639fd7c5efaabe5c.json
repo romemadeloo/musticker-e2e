@@ -1,1 +1,1 @@
-{"id":"205f43cc9b97bf87639fd7c5efaabe5c","fullName":"storefront/ux/accessibility.spec.ts:12:3","name":"MS-UX-001 core controls are named and keyboard reachable","status":"passed","testResultsByEnv":{"default":"3deea8e1ae67dbce841e555bcec33868"}}
+{"id":"205f43cc9b97bf87639fd7c5efaabe5c","fullName":"storefront/ux/accessibility.spec.ts:12:3","name":"MS-UX-001 core controls are named and keyboard reachable","status":"failed","testResultsByEnv":{"default":"a76d896faa439e3bded0e39428fbb44b"}}
