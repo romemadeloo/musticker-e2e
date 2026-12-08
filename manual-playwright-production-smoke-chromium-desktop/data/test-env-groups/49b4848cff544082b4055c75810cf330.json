@@ -1,1 +1,1 @@
-{"id":"49b4848cff544082b4055c75810cf330","fullName":"admin/api/admin-access.spec.ts:29:5","name":"MS-ADM-001 anonymous GET /sys/kr/dashboard/customers is refused","status":"passed","testResultsByEnv":{"default":"6ebc1e44bbad1e874d092b5b9ea9e116"}}
+{"id":"49b4848cff544082b4055c75810cf330","fullName":"admin/api/admin-access.spec.ts:29:5","name":"MS-ADM-001 anonymous GET /sys/kr/dashboard/customers is refused","status":"passed","testResultsByEnv":{"default":"0adb46faf7710997c9dd65f66af0a2d2"}}
