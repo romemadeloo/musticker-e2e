@@ -1,1 +1,1 @@
-{"id":"7a67ea3b25c2ef2f3f1aeded7b670b8c","fullName":"storefront/configuration/sticker-catalog-configurator.spec.ts:24:5","name":"MS-CFG-017 둥근 사각 스티커 supports size and quantity selection through to cart","status":"passed","testResultsByEnv":{"default":"80bba76f27161f98f0e686fd82a5852b"}}
+{"id":"7a67ea3b25c2ef2f3f1aeded7b670b8c","fullName":"storefront/configuration/sticker-catalog-configurator.spec.ts:24:5","name":"MS-CFG-017 둥근 사각 스티커 supports size and quantity selection through to cart","status":"passed","testResultsByEnv":{"default":"6ba7f32638e500f1530e95abb845be66"}}
