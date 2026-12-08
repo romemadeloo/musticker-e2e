@@ -1,1 +1,1 @@
-{"id":"dee5a918ac6c559cf5eec6f5af63d5b6","fullName":"storefront/discovery/faq.spec.ts:8:3","name":"MS-DSC-004 FAQ topics and accordions are usable","status":"passed","testResultsByEnv":{"default":"7bff2f95bb36a925ee595153fcf300fd"}}
+{"id":"dee5a918ac6c559cf5eec6f5af63d5b6","fullName":"storefront/discovery/faq.spec.ts:8:3","name":"MS-DSC-004 FAQ topics and accordions are usable","status":"failed","testResultsByEnv":{"default":"ae674c73e2f22d19cb12ac4a0bc8b72a"}}
