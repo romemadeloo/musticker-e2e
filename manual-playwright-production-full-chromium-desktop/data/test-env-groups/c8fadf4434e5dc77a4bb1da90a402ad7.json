@@ -1,1 +1,1 @@
-{"id":"c8fadf4434e5dc77a4bb1da90a402ad7","fullName":"admin/panel/admin-auth-guard.spec.ts:18:5","name":"MS-ADM-002 an anonymous visitor to /manage-notice is sent to sign in and back","status":"passed","testResultsByEnv":{"default":"29d6562b9f615f94175fc867687a841e"}}
+{"id":"c8fadf4434e5dc77a4bb1da90a402ad7","fullName":"admin/panel/admin-auth-guard.spec.ts:18:5","name":"MS-ADM-002 an anonymous visitor to /manage-notice is sent to sign in and back","status":"passed","testResultsByEnv":{"default":"a8b0d9fdfdd4c593ee11f25a380a0139"}}
