@@ -1,1 +1,1 @@
-{"id":"d2388c6bfec203c3509bbff199afe1e1","fullName":"storefront/account/order-history.spec.ts:36:3","name":"MS-ACC-001 order history lists the member's orders with a number and a date each @smoke","status":"failed","testResultsByEnv":{"default":"6269497d661d3259d46657730a4ada35"}}
+{"id":"d2388c6bfec203c3509bbff199afe1e1","fullName":"storefront/account/order-history.spec.ts:36:3","name":"MS-ACC-001 order history lists the member's orders with a number and a date each @smoke","status":"passed","testResultsByEnv":{"default":"c416ef59173d4a3d261e5c9cbd782ec5"}}
