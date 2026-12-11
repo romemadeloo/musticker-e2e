@@ -1,1 +1,1 @@
-{"id":"45274778c66ff8be3871de098dd61437","fullName":"admin/panel/admin-auth-guard.spec.ts:18:5","name":"MS-ADM-002 an anonymous visitor to /couriers is sent to sign in and back","status":"passed","testResultsByEnv":{"default":"d72858ecad5f1dd5d58871a6f046e6b2"}}
+{"id":"45274778c66ff8be3871de098dd61437","fullName":"admin/panel/admin-auth-guard.spec.ts:18:5","name":"MS-ADM-002 an anonymous visitor to /couriers is sent to sign in and back","status":"passed","testResultsByEnv":{"default":"03867bbe374509bdebe97fad36716890"}}

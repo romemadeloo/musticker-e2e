@@ -1,1 +1,1 @@
-{"id":"53cedfea8c45d8a5765a43491041333e","fullName":"storefront/security/throttle-detection.spec.ts:121:3","name":"MS-WAF-005 chunks that keep answering 502 are handed back for the guard to report","status":"passed","testResultsByEnv":{"default":"5dde0637ca50c57c5e1ea96ba2cb782f"}}
+{"id":"53cedfea8c45d8a5765a43491041333e","fullName":"storefront/security/throttle-detection.spec.ts:121:3","name":"MS-WAF-005 chunks that keep answering 502 are handed back for the guard to report","status":"passed","testResultsByEnv":{"default":"cbe41c0674d4e2f7fd2b4226cdc36f63"}}
