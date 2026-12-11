@@ -1,1 +1,1 @@
-{"id":"dbdb260c090befa69297387a35df5eca","fullName":"storefront/navigation/storefront-smoke.spec.ts:11:3","name":"MS-NAV-001 homepage loads with critical public content","status":"passed","testResultsByEnv":{"default":"7fab7e6228dc2f6dbc70cd1c83c34a2f"}}
+{"id":"dbdb260c090befa69297387a35df5eca","fullName":"storefront/navigation/storefront-smoke.spec.ts:11:3","name":"MS-NAV-001 homepage loads with critical public content","status":"failed","testResultsByEnv":{"default":"01b3f53a29c4e53cfc355ed7bb0872b0"}}
