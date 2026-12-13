@@ -1,1 +1,1 @@
-{"id":"883be9ac9169f46cc0990a96c8c4ea6d","fullName":"admin/api/admin-access.spec.ts:29:5","name":"MS-ADM-001 anonymous GET /sys/kr/holiday/all is refused","status":"passed","testResultsByEnv":{"default":"f5c6a96deb817a8dc7ba77f254a6b88e"}}
+{"id":"883be9ac9169f46cc0990a96c8c4ea6d","fullName":"admin/api/admin-access.spec.ts:29:5","name":"MS-ADM-001 anonymous GET /sys/kr/holiday/all is refused","status":"passed","testResultsByEnv":{"default":"8d2cc2e2621579f3b0d3a57658c35e12"}}
