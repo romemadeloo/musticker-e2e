@@ -1,1 +1,1 @@
-{"id":"3e2bdfbe225c88673efda3fad035b957","fullName":"storefront/navigation/storefront-smoke.spec.ts:44:3","name":"MS-NAV-003 header search opens and finds hologram sticker content","status":"failed","testResultsByEnv":{"default":"bcf43068a4f5df22670b50ffe71a8d61"}}
+{"id":"3e2bdfbe225c88673efda3fad035b957","fullName":"storefront/navigation/storefront-smoke.spec.ts:44:3","name":"MS-NAV-003 header search opens and finds hologram sticker content","status":"failed","testResultsByEnv":{"default":"2fac21039a1ede245bee8a8641fe0cb9"}}
