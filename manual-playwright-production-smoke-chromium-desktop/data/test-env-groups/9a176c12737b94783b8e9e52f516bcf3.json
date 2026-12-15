@@ -1,1 +1,1 @@
-{"id":"9a176c12737b94783b8e9e52f516bcf3","fullName":"storefront/configuration/product-config.spec.ts:19:3","name":"MS-CFG-001 die-cut sticker supports size and quantity selection","status":"passed","testResultsByEnv":{"default":"be297c361e43dd4a343a2d74ea06016f"}}
+{"id":"9a176c12737b94783b8e9e52f516bcf3","fullName":"storefront/configuration/product-config.spec.ts:19:3","name":"MS-CFG-001 die-cut sticker supports size and quantity selection","status":"failed","testResultsByEnv":{"default":"9f6c43cf6d4aa419795d73935048c69d"}}
