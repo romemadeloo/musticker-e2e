@@ -1,1 +1,1 @@
-{"id":"bcab2b507aa2be31a671a67996ba2c82","fullName":"admin/panel/admin-panel.spec.ts:26:3","name":"MS-ADM-004 every order status tab shows the count the API holds for it","status":"skipped","testResultsByEnv":{"default":"6430b659b6d7df404d7769d3bce1258c"}}
+{"id":"bcab2b507aa2be31a671a67996ba2c82","fullName":"admin/panel/admin-panel.spec.ts:26:3","name":"MS-ADM-004 every order status tab shows the count the API holds for it","status":"skipped","testResultsByEnv":{"default":"87689ea5aa2dceaa92574a8fdbcd7c0f"}}
