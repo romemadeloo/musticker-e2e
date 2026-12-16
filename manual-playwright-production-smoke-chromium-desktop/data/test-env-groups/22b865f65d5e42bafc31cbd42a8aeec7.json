@@ -1,1 +1,1 @@
-{"id":"22b865f65d5e42bafc31cbd42a8aeec7","fullName":"storefront/auth/change-password.spec.ts:41:5","name":"MS-AUTH-022 account profile exposes the password change controls @smoke","status":"passed","testResultsByEnv":{"default":"c84ce86d6c659647525dbcab482c6120"}}
+{"id":"22b865f65d5e42bafc31cbd42a8aeec7","fullName":"storefront/auth/change-password.spec.ts:41:5","name":"MS-AUTH-022 account profile exposes the password change controls @smoke","status":"failed","testResultsByEnv":{"default":"a9c4fd5e9f3d5bfced2bbe9f71922c89"}}
