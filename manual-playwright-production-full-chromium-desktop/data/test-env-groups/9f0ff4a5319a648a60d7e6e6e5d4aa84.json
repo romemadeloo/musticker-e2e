@@ -1,1 +1,1 @@
-{"id":"9f0ff4a5319a648a60d7e6e6e5d4aa84","fullName":"storefront/navigation/footer.spec.ts:36:3","name":"MS-NAV-013 footer product links open their category and product pages, each keeping the footer","status":"passed","testResultsByEnv":{"default":"599769e993511658e72a517faa44b5da"}}
+{"id":"9f0ff4a5319a648a60d7e6e6e5d4aa84","fullName":"storefront/navigation/footer.spec.ts:36:3","name":"MS-NAV-013 footer product links open their category and product pages, each keeping the footer","status":"passed","testResultsByEnv":{"default":"100a4373d697adfbbfd4b8794e2f6af3"}}
