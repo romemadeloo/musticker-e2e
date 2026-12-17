@@ -1,1 +1,1 @@
-{"id":"db7251d961d8d850feacf88cfc30df2c","fullName":"storefront/discovery/category-discovery.spec.ts:8:3","name":"MS-DSC-001 sticker category lists expected product links","status":"passed","testResultsByEnv":{"default":"391dd3fa869831d69eebec858ffec46a"}}
+{"id":"db7251d961d8d850feacf88cfc30df2c","fullName":"storefront/discovery/category-discovery.spec.ts:8:3","name":"MS-DSC-001 sticker category lists expected product links","status":"failed","testResultsByEnv":{"default":"382f24e9e2dce02d173a4fc1e68f381b"}}
