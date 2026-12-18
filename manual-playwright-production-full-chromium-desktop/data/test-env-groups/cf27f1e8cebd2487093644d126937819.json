@@ -1,1 +1,1 @@
-{"id":"cf27f1e8cebd2487093644d126937819","fullName":"storefront/account/points.spec.ts:67:3","name":"MS-ACC-017 전체 보기 opens the quest list with the same progress as the 챌린지 card","status":"passed","testResultsByEnv":{"default":"6eef2c0cd9f8b747bf218eaa8f4159e7"}}
+{"id":"cf27f1e8cebd2487093644d126937819","fullName":"storefront/account/points.spec.ts:67:3","name":"MS-ACC-017 전체 보기 opens the quest list with the same progress as the 챌린지 card","status":"passed","testResultsByEnv":{"default":"18bc3cd27ba655c53b6a90df8b23186b"}}

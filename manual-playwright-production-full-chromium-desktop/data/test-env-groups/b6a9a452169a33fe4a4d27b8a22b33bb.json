@@ -1,1 +1,1 @@
-{"id":"b6a9a452169a33fe4a4d27b8a22b33bb","fullName":"storefront/navigation/footer.spec.ts:82:3","name":"MS-NAV-017 footer 사업자정보확인 opens the FTC lookup for the registration number it shows","status":"passed","testResultsByEnv":{"default":"2f828606ec78476fa2c5b1d71fc5dd4e"}}
+{"id":"b6a9a452169a33fe4a4d27b8a22b33bb","fullName":"storefront/navigation/footer.spec.ts:82:3","name":"MS-NAV-017 footer 사업자정보확인 opens the FTC lookup for the registration number it shows","status":"passed","testResultsByEnv":{"default":"45df7b233854aa90c52b58827c667fc4"}}
