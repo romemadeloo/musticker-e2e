@@ -1,1 +1,1 @@
-{"id":"8e8d6554b06c99bd16387a791cc1b8b8","fullName":"storefront/auth/login.spec.ts:154:3","name":"MS-AUTH-028 a member-only route is not reachable anonymously","status":"failed","testResultsByEnv":{"default":"52a0ee610b85bfbd7bae77e9d71d4a6a"}}
+{"id":"8e8d6554b06c99bd16387a791cc1b8b8","fullName":"storefront/auth/login.spec.ts:154:3","name":"MS-AUTH-028 a member-only route is not reachable anonymously","status":"failed","testResultsByEnv":{"default":"6fecaf2a18974ac4ff775f23aa98ce86"}}

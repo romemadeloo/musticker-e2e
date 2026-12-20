@@ -1,1 +1,1 @@
-{"id":"8b60e7a3a80d7f5e7f4d4468899f9e8c","fullName":"storefront/checkout/checkout-page.spec.ts:96:5","name":"MS-CHK-010 일반 배송 promises a delivery window after today and charges the fee the summary shows","status":"failed","testResultsByEnv":{"default":"10443ec8f1f33765df71012465b3db8a"}}
+{"id":"8b60e7a3a80d7f5e7f4d4468899f9e8c","fullName":"storefront/checkout/checkout-page.spec.ts:96:5","name":"MS-CHK-010 일반 배송 promises a delivery window after today and charges the fee the summary shows","status":"failed","testResultsByEnv":{"default":"eb4fc961004c3f8fd1b045cb52daecbc"}}
